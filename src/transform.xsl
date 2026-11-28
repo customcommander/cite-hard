@@ -14,11 +14,6 @@
 
   <xsl:param name="stylename"/>
 
-  <!-- Pseudo-variables: the fixed name list routed at compile time (ADR 0004).
-       Each has its own lib.pseudo_<name> and lib.test_pseudo_<name>, which read ctx;
-       every other name reads the reference. -->
-  <xsl:variable name="pseudo-variables" select="' locator label citation-number year-suffix first-reference-note-number citation-label '"/>
-
   <xsl:variable name="dialect">
     <xsl:variable name="locale" select="/csl:style/@default-locale"/>
     <xsl:choose>
@@ -367,13 +362,18 @@
       <xsl:variable name="attr" select="name()"/>
       <xsl:for-each select="str:tokenize(normalize-space(.), ' ')">
         <xsl:variable name="token" select="string(.)"/>
-        <xsl:variable name="pseudo" select="contains($pseudo-variables, concat(' ', $token, ' '))"/>
         <xsl:value-of select="concat(' ', $join, ' ')"/>
         <xsl:choose>
           <xsl:when test="$attr = 'type'">lib.test_type(reference, '<xsl:value-of select="$token"/>')</xsl:when>
           <!-- locator="page": compares the Cite's locator label. -->
           <xsl:when test="$attr = 'locator'">lib.test_locator(ctx, '<xsl:value-of select="$token"/>')</xsl:when>
-          <xsl:when test="$attr = 'variable' and $pseudo">lib.test_pseudo_<xsl:value-of select="translate($token, '-', '_')"/>(ctx)</xsl:when>
+          <!-- Pseudo-variables: a fixed name list routed at compile time (ADR 0004); each reads ctx. Every other name reads the reference. -->
+          <xsl:when test="$attr = 'variable' and $token = 'locator'">lib.test_pseudo_locator(ctx)</xsl:when>
+          <xsl:when test="$attr = 'variable' and $token = 'label'">lib.test_pseudo_label(ctx)</xsl:when>
+          <xsl:when test="$attr = 'variable' and $token = 'citation-number'">lib.test_pseudo_citation_number(ctx)</xsl:when>
+          <xsl:when test="$attr = 'variable' and $token = 'year-suffix'">lib.test_pseudo_year_suffix(ctx)</xsl:when>
+          <xsl:when test="$attr = 'variable' and $token = 'first-reference-note-number'">lib.test_pseudo_first_reference_note_number(ctx)</xsl:when>
+          <xsl:when test="$attr = 'variable' and $token = 'citation-label'">lib.test_pseudo_citation_label(ctx)</xsl:when>
           <xsl:when test="$attr = 'variable'">lib.test_variable(reference['<xsl:value-of select="$token"/>'])</xsl:when>
           <xsl:when test="$attr = 'is-numeric'">lib.test_is_numeric(reference['<xsl:value-of select="$token"/>'])</xsl:when>
           <xsl:when test="$attr = 'is-uncertain-date'">lib.test_is_uncertain_date(reference['<xsl:value-of select="$token"/>'])</xsl:when>
@@ -483,7 +483,12 @@
 
   <xsl:template match="csl:text[@variable]" mode="function-call">
     <xsl:choose>
-      <xsl:when test="contains($pseudo-variables, concat(' ', @variable, ' '))">lib.pseudo_<xsl:value-of select="translate(@variable, '-', '_')"/>(ctx)</xsl:when>
+      <xsl:when test="@variable = 'locator'">lib.pseudo_locator(ctx)</xsl:when>
+      <xsl:when test="@variable = 'label'">lib.pseudo_label(ctx)</xsl:when>
+      <xsl:when test="@variable = 'citation-number'">lib.pseudo_citation_number(ctx)</xsl:when>
+      <xsl:when test="@variable = 'year-suffix'">lib.pseudo_year_suffix(ctx)</xsl:when>
+      <xsl:when test="@variable = 'first-reference-note-number'">lib.pseudo_first_reference_note_number(ctx)</xsl:when>
+      <xsl:when test="@variable = 'citation-label'">lib.pseudo_citation_label(ctx)</xsl:when>
       <xsl:otherwise>
     lib.variable(
       ctx,
