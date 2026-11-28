@@ -170,6 +170,17 @@ function variable(ctx, reference, name, fallback) {
 }
 
 /**
+ * A pseudo-variable: XSLT passes the value it read from ctx.
+ * @param {!Object} ctx
+ * @param {?} value
+ */
+function pseudo_variable(ctx, value) {
+  const out = leaf(value ?? '');
+  out.variable = true;
+  return out;
+}
+
+/**
  * @param {!Object} ctx
  * @param {?} value
  */
@@ -391,6 +402,7 @@ exports = {
   number_roman,
   render,
   strip_periods,
+  pseudo_variable,
   substitute,
   term,
   test_is_numeric,

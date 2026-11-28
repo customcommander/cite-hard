@@ -56,6 +56,10 @@ function Ctx(){}
 Ctx.prototype.cite;
 Ctx.prototype.cluster;
 Ctx.prototype.overrides;
+Ctx.prototype.citationNumber;
+Ctx.prototype.yearSuffix;
+Ctx.prototype.firstReferenceNoteNumber;
+Ctx.prototype.citationLabel;
 
 // Collapse items (ADR 0008).
 function CollapseItem(){}

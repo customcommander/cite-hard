@@ -14,6 +14,19 @@
 
   <xsl:param name="stylename"/>
 
+  <!-- Pseudo-variables: the fixed name list routed at compile time (ADR 0004). Each reads ctx; every other name reads the reference. -->
+  <xsl:template name="pseudo-variable-value">
+    <xsl:param name="name"/>
+    <xsl:choose>
+      <xsl:when test="$name = 'locator'">ctx.cite?.locator</xsl:when>
+      <xsl:when test="$name = 'label'">ctx.cite?.label</xsl:when>
+      <xsl:when test="$name = 'citation-number'">ctx.citationNumber</xsl:when>
+      <xsl:when test="$name = 'year-suffix'">ctx.yearSuffix</xsl:when>
+      <xsl:when test="$name = 'first-reference-note-number'">ctx.firstReferenceNoteNumber</xsl:when>
+      <xsl:when test="$name = 'citation-label'">ctx.citationLabel</xsl:when>
+    </xsl:choose>
+  </xsl:template>
+
   <xsl:variable name="dialect">
     <xsl:variable name="locale" select="/csl:style/@default-locale"/>
     <xsl:choose>
@@ -340,7 +353,7 @@
   </xsl:template>
 
   <!-- One test call per attribute token, constants baked in, joined by the match operator.
-       Pseudo-variable `locator` reads ctx.cite; every other variable name reads the reference (ADR 0004). -->
+       Pseudo-variables read ctx; every other variable name reads the reference (ADR 0004). -->
   <xsl:template match="csl:if | csl:else-if" mode="bool-condition">
     <xsl:variable name="match" select="concat(@match, '')"/>
     <xsl:variable name="seed">
@@ -362,10 +375,13 @@
       <xsl:variable name="attr" select="name()"/>
       <xsl:for-each select="str:tokenize(normalize-space(.), ' ')">
         <xsl:variable name="token" select="string(.)"/>
-        <!-- JS expression for the variable named by the token; pseudo-variable `locator` reads ctx.cite. -->
+        <!-- JS expression for the variable named by the token. -->
+        <xsl:variable name="pseudo">
+          <xsl:call-template name="pseudo-variable-value"><xsl:with-param name="name" select="$token"/></xsl:call-template>
+        </xsl:variable>
         <xsl:variable name="value">
           <xsl:choose>
-            <xsl:when test="$token = 'locator'">ctx.cite?.locator</xsl:when>
+            <xsl:when test="$pseudo != ''"><xsl:value-of select="$pseudo"/></xsl:when>
             <xsl:otherwise>reference['<xsl:value-of select="$token"/>']</xsl:otherwise>
           </xsl:choose>
         </xsl:variable>
@@ -377,6 +393,8 @@
           <xsl:when test="$attr = 'variable'">lib.test_variable(<xsl:value-of select="$value"/>)</xsl:when>
           <xsl:when test="$attr = 'is-numeric'">lib.test_is_numeric(<xsl:value-of select="$value"/>)</xsl:when>
           <xsl:when test="$attr = 'is-uncertain-date'">lib.test_is_uncertain_date(<xsl:value-of select="$value"/>)</xsl:when>
+          <!-- Stubbed false until the Cluster context exists. -->
+          <xsl:when test="$attr = 'position' or $attr = 'disambiguate'">false</xsl:when>
           <!-- Anything else is a test for a future ticket. -->
           <xsl:otherwise>'TODO:<xsl:value-of select="$attr"/>'</xsl:otherwise>
         </xsl:choose>
@@ -479,6 +497,12 @@
        For <text macro="..."> see MACRO section -->
 
   <xsl:template match="csl:text[@variable]" mode="function-call">
+    <xsl:variable name="pseudo">
+      <xsl:call-template name="pseudo-variable-value"><xsl:with-param name="name" select="@variable"/></xsl:call-template>
+    </xsl:variable>
+    <xsl:choose>
+      <xsl:when test="$pseudo != ''">lib.pseudo_variable(ctx, <xsl:value-of select="$pseudo"/>)</xsl:when>
+      <xsl:otherwise>
     lib.variable(
       ctx,
       reference,
@@ -494,6 +518,8 @@
         </xsl:otherwise>
       </xsl:choose>
     )
+      </xsl:otherwise>
+    </xsl:choose>
   </xsl:template>
 
   <xsl:template match="csl:text[@term]" mode="function-call">

@@ -5,111 +5,111 @@ affix_PrefixFullCitationTextOnly: date group name names
 affix_PrefixWithDecorations: date group name names
 affix_SpaceWithQuotes: variable
 affix_TextNodeWithMacro: value wrap
-affix_WithCommas: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+affix_WithCommas: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 affix_WordProcessorAffixNoSpace: name names variable
 bugreports_Abnt: group name names
-bugreports_AccidentalAllCaps: branch case_capitalize_first choose date format group label name names term test_is_numeric test_type test_variable value variable wrap
-bugreports_AllCapsLeakage: branch case_capitalize_first choose date format group label name names term test_is_numeric test_type test_variable value variable wrap
+bugreports_AccidentalAllCaps: branch case_capitalize_first choose date format group label name names pseudo_variable term test_is_numeric test_type test_variable value variable wrap
+bugreports_AllCapsLeakage: branch case_capitalize_first choose date format group label name names pseudo_variable term test_is_numeric test_type test_variable value variable wrap
 bugreports_ApostropheOnParticle: name names
 bugreports_ArabicLocale: name names
 bugreports_AsaSpacing: group value variable wrap
-bugreports_AsmJournals: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type variable wrap
-bugreports_AuthorPosition: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable value variable wrap
-bugreports_AuthorYear: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
-bugreports_AutomaticallyDeleteItemsFails: branch choose date format group label name names strip_periods test_type variable wrap
+bugreports_AsmJournals: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type variable wrap
+bugreports_AuthorPosition: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable value variable wrap
+bugreports_AuthorYear: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
+bugreports_AutomaticallyDeleteItemsFails: branch choose date format group label name names pseudo_variable strip_periods test_type variable wrap
 bugreports_BadCitationUpdate: date name names wrap
-bugreports_BadDelimiterBeforeCollapse: branch case_capitalize_first choose date format group label name names number_ordinal term test_is_numeric test_type test_variable variable wrap
-bugreports_ByBy: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_BadDelimiterBeforeCollapse: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable term test_is_numeric test_type test_variable variable wrap
+bugreports_ByBy: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
 bugreports_CapsAfterOneWordPrefix: term
-bugreports_ChicagoAuthorDateLooping: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_ChicagoAuthorDateLooping: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 bugreports_ChineseCharactersFamilyOnlyPluralLabel: name names
-bugreports_CitationSortsWithEtAl: choose date format group name names term test_variable variable wrap
+bugreports_CitationSortsWithEtAl: choose date format group name names pseudo_variable term test_variable wrap
 bugreports_CollapseFailure: date format group name names variable wrap
 bugreports_ContainerTitleShort: group value variable
 bugreports_ContentPunctuationDuplicate1: date format group value variable wrap
 bugreports_ContextualPluralWithMainItemFields: label variable wrap
-bugreports_CreepingAddNames: branch case_capitalize_first case_lowercase choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
-bugreports_DelimiterOnLayout: term variable
-bugreports_DelimitersOnLocator: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_DemoPageFullCiteCruftOnSubsequent: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable value variable wrap
-bugreports_DisambiguationAddNames: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_DisambiguationAddNamesBibliography: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_DoubleEncodedAngleBraces: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal term test_is_numeric test_type test_variable value variable wrap
+bugreports_CreepingAddNames: branch case_capitalize_first case_lowercase choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
+bugreports_DelimiterOnLayout: pseudo_variable term
+bugreports_DelimitersOnLocator: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_DemoPageFullCiteCruftOnSubsequent: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable value variable wrap
+bugreports_DisambiguationAddNames: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_DisambiguationAddNamesBibliography: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_DoubleEncodedAngleBraces: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_type test_variable value variable wrap
 bugreports_DroppingGroupDelimiterSpace: format group variable
-bugreports_DuplicateSpaces: branch choose date format group label name names strip_periods test_type variable wrap
-bugreports_DuplicateSpaces2: branch case_capitalize_first case_lowercase choose date format group label name names strip_periods term test_type test_variable value variable wrap
-bugreports_DuplicateSpaces3: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_DuplicateTerminalPunctuationInBibliography: branch case_capitalize_first case_lowercase choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+bugreports_DuplicateSpaces: branch choose date format group label name names pseudo_variable strip_periods test_type variable wrap
+bugreports_DuplicateSpaces2: branch case_capitalize_first case_lowercase choose date format group label name names pseudo_variable strip_periods term test_type test_variable value variable wrap
+bugreports_DuplicateSpaces3: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_DuplicateTerminalPunctuationInBibliography: branch case_capitalize_first case_lowercase choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 bugreports_EmptyIfMatchNoneFail: branch choose test_type test_variable variable
-bugreports_EnvAndUrb: case_title choose group name names variable wrap
+bugreports_EnvAndUrb: case_title choose group name names pseudo_variable variable wrap
 bugreports_EtAlSubsequent: name names
-bugreports_FourAndFour: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_FourAndFour: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 bugreports_FrenchApostrophe: variable
-bugreports_GreekStyleProblems: branch case_lowercase choose date format group label name names strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
-bugreports_GreekStyleTwoEditors: branch case_lowercase choose date format group label name names strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
-bugreports_IeeePunctuation: branch choose date format group label name names strip_periods test_type variable wrap
-bugreports_LabelsOutOfPlace: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_GreekStyleProblems: branch case_lowercase choose date format group label name names pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_GreekStyleTwoEditors: branch case_lowercase choose date format group label name names pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_IeeePunctuation: branch choose date format group label name names pseudo_variable strip_periods test_type variable wrap
+bugreports_LabelsOutOfPlace: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 bugreports_LegislationCrash: branch date format name names value variable wrap
-bugreports_MatchedAuthorAndDate: branch case_capitalize_first case_lowercase case_title choose date format group name names number_numeric number_ordinal term test_is_numeric test_type test_variable variable wrap
-bugreports_MissingItemInJoin: branch choose date format name names test_locator test_type test_variable value variable wrap
-bugreports_MovePunctuationInsideQuotesForLocator: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
-bugreports_NoCaseEscape: branch case_capitalize_first case_title choose date display DisplayAttrs format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_MatchedAuthorAndDate: branch case_capitalize_first case_lowercase case_title choose date format group name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_type test_variable variable wrap
+bugreports_MissingItemInJoin: branch choose date format name names pseudo_variable test_locator test_type test_variable value variable wrap
+bugreports_MovePunctuationInsideQuotesForLocator: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_NoCaseEscape: branch case_capitalize_first case_title choose date display DisplayAttrs format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
 bugreports_NoEventInNestedMacroWithOldProcessor: branch case_capitalize_first choose group test_type test_variable value variable wrap
-bugreports_NoTitle: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+bugreports_NoTitle: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 bugreports_NumberAffixEscape: group number_numeric wrap
 bugreports_NumberInMacroWithVerticalAlign: format number_numeric
-bugreports_OldMhraDisambiguationFailure: branch case_lowercase choose date format group label name names number_numeric number_ordinal number_roman strip_periods term test_is_numeric test_type test_variable variable wrap
+bugreports_OldMhraDisambiguationFailure: branch case_lowercase choose date format group label name names number_numeric number_ordinal number_roman pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 bugreports_OverwriteCitationItems: variable
-bugreports_ProcessorHang1: branch case_capitalize_first choose date format group label name names number_long_ordinal term test_is_numeric test_type test_variable variable wrap
-bugreports_SectionAndLocator: group variable
-bugreports_SelfLink: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_ProcessorHang1: branch case_capitalize_first choose date format group label name names number_long_ordinal pseudo_variable term test_is_numeric test_type test_variable variable wrap
+bugreports_SectionAndLocator: group pseudo_variable variable
+bugreports_SelfLink: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
 bugreports_SimpleBib: value
-bugreports_SingleQuote: branch choose date format group label name names strip_periods test_type variable wrap
-bugreports_SingleQuoteXml: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
+bugreports_SingleQuote: branch choose date format group label name names pseudo_variable strip_periods test_type variable wrap
+bugreports_SingleQuoteXml: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
 bugreports_SingletonIfMatchNoneFail: branch choose test_type test_variable variable
-bugreports_SmallCapsEscape: branch case_capitalize_first case_title choose date display DisplayAttrs format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
-bugreports_SortSecondaryKey: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_SortSecondaryKeyBibliography: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_SortedIeeeItalicsFail: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_StyleError001: branch case_capitalize_first choose date format group label name names number_ordinal term test_is_numeric test_locator test_type test_variable value variable wrap
-bugreports_ThesisUniversityAppearsTwice: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_SmallCapsEscape: branch case_capitalize_first case_title choose date display DisplayAttrs format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_SortSecondaryKey: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_SortSecondaryKeyBibliography: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_SortedIeeeItalicsFail: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_StyleError001: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable value variable wrap
+bugreports_ThesisUniversityAppearsTwice: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 bugreports_TitleCase: case_title variable
-bugreports_UndefinedBeforeVal: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
-bugreports_UndefinedInName: branch choose date format group name names number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
-bugreports_UndefinedInName2: branch case_capitalize_first choose date format group name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_UndefinedInName3: branch case_lowercase choose date format group label name names number_numeric number_ordinal number_roman strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
-bugreports_UndefinedNotString: branch case_capitalize_all case_lowercase case_title choose date format group name names term test_type test_variable variable wrap
-bugreports_UndefinedStr: branch case_sentence case_title choose date group label name names strip_periods term test_type test_variable variable wrap
+bugreports_UndefinedBeforeVal: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_UndefinedInName: branch choose date format group name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
+bugreports_UndefinedInName2: branch case_capitalize_first choose date format group name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_UndefinedInName3: branch case_lowercase choose date format group label name names number_numeric number_ordinal number_roman pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+bugreports_UndefinedNotString: branch case_capitalize_all case_lowercase case_title choose date format group name names pseudo_variable term test_type test_variable variable wrap
+bugreports_UndefinedStr: branch case_sentence case_title choose date group label name names pseudo_variable strip_periods term test_type test_variable variable wrap
 bugreports_UnisaHarvardInitialization: choose date name names term test_variable value wrap
-bugreports_YearSuffixInHarvard1: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_YearSuffixInHarvard1: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
 bugreports_YearSuffixLingers: date group name names value
 bugreports_disambigHang: date group name names
-bugreports_disambiguate: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+bugreports_disambiguate: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 bugreports_effingBug: group variable wrap
-bugreports_ikeyOne: branch case_title choose date format group name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-bugreports_parenthesis: branch case_capitalize_first case_lowercase choose date format group label name names strip_periods term test_type test_variable value variable wrap
+bugreports_ikeyOne: branch case_title choose date format group name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+bugreports_parenthesis: branch case_capitalize_first case_lowercase choose date format group label name names pseudo_variable strip_periods term test_type test_variable value variable wrap
 bugreports_parseName: date group name names value
-bugreports_undefinedCrash: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type variable wrap
+bugreports_undefinedCrash: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type variable wrap
 collapse_AuthorCollapse: date group name names
 collapse_AuthorCollapseDifferentAuthorsOneWithEtAl: date group name names
 collapse_AuthorCollapseNoDate: date group name names
 collapse_AuthorCollapseNoDateSorted: date group name names
-collapse_ChicagoAfterCollapse: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
-collapse_CitationNumberRangesInsert: variable wrap
-collapse_CitationNumberRangesMixed: variable wrap
-collapse_CitationNumberRangesMixed2: variable wrap
-collapse_CitationNumberRangesMixed3: variable wrap
-collapse_CitationNumberRangesOneOnly: value variable wrap
-collapse_CitationNumberRangesWithAffixes: variable wrap
-collapse_CitationNumberRangesWithAffixesGrouped: case_capitalize_first choose group label test_locator variable wrap
-collapse_CitationNumberRangesWithAffixesGroupedLocator: case_capitalize_first choose group label test_locator variable wrap
-collapse_CitationNumberRangesWithAffixesNoCollapse: variable wrap
-collapse_NumericDuplicate: variable
-collapse_NumericDuplicate2: variable
-collapse_TrailingDelimiter: date group name names variable
-collapse_YearSuffixCollapse: date group name names variable
-collapse_YearSuffixCollapseNoRange: date group name names variable
-collapse_YearSuffixCollapseNoYearSuffixDelimiter: date group name names variable
+collapse_ChicagoAfterCollapse: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
+collapse_CitationNumberRangesInsert: pseudo_variable wrap
+collapse_CitationNumberRangesMixed: pseudo_variable wrap
+collapse_CitationNumberRangesMixed2: pseudo_variable wrap
+collapse_CitationNumberRangesMixed3: pseudo_variable wrap
+collapse_CitationNumberRangesOneOnly: pseudo_variable value wrap
+collapse_CitationNumberRangesWithAffixes: pseudo_variable wrap
+collapse_CitationNumberRangesWithAffixesGrouped: case_capitalize_first choose group label pseudo_variable test_locator wrap
+collapse_CitationNumberRangesWithAffixesGroupedLocator: case_capitalize_first choose group label pseudo_variable test_locator wrap
+collapse_CitationNumberRangesWithAffixesNoCollapse: pseudo_variable wrap
+collapse_NumericDuplicate: pseudo_variable
+collapse_NumericDuplicate2: pseudo_variable
+collapse_TrailingDelimiter: date group name names pseudo_variable
+collapse_YearSuffixCollapse: date group name names pseudo_variable
+collapse_YearSuffixCollapseNoRange: date group name names pseudo_variable
+collapse_YearSuffixCollapseNoYearSuffixDelimiter: date group name names pseudo_variable
 collapse_YearSuffixImplicitCollapseNoYearSuffixDelimiter: date group name names
 condition_EmptyDate: choose test_variable value
 condition_EmptyIsNumericFalse: choose test_is_numeric value
@@ -122,20 +122,20 @@ condition_NameAndTextVars: choose test_variable value
 condition_NumberIsNumeric: choose test_is_numeric value
 condition_NumeralIsNumeric: choose test_is_numeric value
 condition_NumeralWithTextIsNumeric: choose test_is_numeric value
-condition_RefTypeBranching: choose date format group label name names test_type variable wrap
+condition_RefTypeBranching: choose date format group label name names pseudo_variable test_type variable wrap
 condition_SingletonIfMatchNone: branch choose name names test_variable
 condition_TextIsNotNumeric: choose test_is_numeric value
 condition_VariableAll: choose test_variable value
 condition_VariableAny: choose test_variable value
 condition_VariableNone: choose test_variable value
 date_Accessed: date
-date_AccessedCrash: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable value variable wrap
+date_AccessedCrash: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable value variable wrap
 date_DateAD: date wrap
 date_DateBC: date wrap
 date_DateNoDateNoTest: date wrap
 date_DateNoDateWithTest: choose date term test_variable variable wrap
 date_DayOrdinalDayOneOnly: date group variable wrap
-date_DisappearingBug: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable value variable wrap
+date_DisappearingBug: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable value variable wrap
 date_EmptyStrings: date
 date_IgnoreNonexistentSort: variable
 date_InPress: date group name names
@@ -225,10 +225,10 @@ date_TextFormYeardateYearRange: date wrap
 date_TextFormYeardateYearRangeOpen: date wrap
 date_Uncertain: choose date test_is_uncertain_date value wrap
 date_VariousInvalidDates: date value
-date_YearSuffixDelimiter: date group name names variable
-date_YearSuffixImplicitWithNoDate: branch case_capitalize_first choose date group name names term test_variable variable wrap
-date_YearSuffixImplicitWithNoDateOneOnly: branch case_capitalize_first choose date group name names term test_variable variable wrap
-date_YearSuffixWithNoDate: branch case_capitalize_first choose date group name names term test_variable variable wrap
+date_YearSuffixDelimiter: date group name names pseudo_variable
+date_YearSuffixImplicitWithNoDate: branch case_capitalize_first choose date group name names pseudo_variable term test_variable wrap
+date_YearSuffixImplicitWithNoDateOneOnly: branch case_capitalize_first choose date group name names pseudo_variable term test_variable wrap
+date_YearSuffixWithNoDate: branch case_capitalize_first choose date group name names pseudo_variable term test_variable wrap
 decorations_AndTermUnaffectedByNameDecorations: name names
 decorations_Baseline: date format group name names value variable wrap
 decorations_NestedQuotes: variable
@@ -239,11 +239,11 @@ decorations_SimpleQuotes: value
 disambiguate_AddNamesFailure: date group name names wrap
 disambiguate_AddNamesFailureWithAddGivenname: date group name names wrap
 disambiguate_AddNamesSuccess: date group name names wrap
-disambiguate_AllNamesBaseNameCountOnFailureIfYearSuffixAvailable: date group name names value variable wrap
-disambiguate_AllNamesGenerally: date group name names variable wrap
-disambiguate_AllNamesSimpleSequence: date group name names variable
+disambiguate_AllNamesBaseNameCountOnFailureIfYearSuffixAvailable: date group name names pseudo_variable value wrap
+disambiguate_AllNamesGenerally: date group name names pseudo_variable wrap
+disambiguate_AllNamesSimpleSequence: date group name names pseudo_variable
 disambiguate_AllNamesWithInitialsBibliography: choose date group name names term test_variable wrap
-disambiguate_AllNamesWithInitialsGenerally: date group name names variable wrap
+disambiguate_AllNamesWithInitialsGenerally: date group name names pseudo_variable wrap
 disambiguate_AndreaEg1a: date group name names wrap
 disambiguate_AndreaEg1b: date group name names wrap
 disambiguate_AndreaEg1c: date group name names wrap
@@ -251,73 +251,73 @@ disambiguate_AndreaEg2: date group name names wrap
 disambiguate_AndreaEg3: date group name names wrap
 disambiguate_AndreaEg4: date group name names wrap
 disambiguate_AndreaEg5: date group name names wrap
-disambiguate_BasedOnEtAlSubsequent: date format name names variable wrap
-disambiguate_BasedOnSubsequentFormWithBackref2: branch choose date name names value variable wrap
-disambiguate_ByCiteBaseNameCountOnFailureIfYearSuffixAvailable: date group name names variable wrap
+disambiguate_BasedOnEtAlSubsequent: date format name names pseudo_variable wrap
+disambiguate_BasedOnSubsequentFormWithBackref2: branch choose date name names pseudo_variable value variable wrap
+disambiguate_ByCiteBaseNameCountOnFailureIfYearSuffixAvailable: date group name names pseudo_variable wrap
 disambiguate_ByCiteDisambiguateCondition: choose date format group name names variable wrap
 disambiguate_ByCiteGivennameExpandCrossNestedNames: name names
 disambiguate_ByCiteGivennameNoShortFormInitializeWith: name names
 disambiguate_ByCiteGivennameShortFormInitializeWith: name names
 disambiguate_ByCiteGivennameShortFormNoInitializeWith: name names
-disambiguate_ByCiteIncremental1: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
-disambiguate_ByCiteIncremental2: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+disambiguate_ByCiteIncremental1: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
+disambiguate_ByCiteIncremental2: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 disambiguate_ByCiteIsDefault: branch case_capitalize_first case_lowercase case_title choose date group label name names number_ordinal term test_is_numeric test_type test_variable value variable wrap
 disambiguate_ByCiteMinimalGivennameExpandMinimalNames: name names value
-disambiguate_ByCiteRetainNamesOnFailureIfYearSuffixNotAvailable: date group name names variable wrap
+disambiguate_ByCiteRetainNamesOnFailureIfYearSuffixNotAvailable: date group name names pseudo_variable wrap
 disambiguate_ByCiteTwoAuthorsSameCite: name names
-disambiguate_ByCiteTwoAuthorsSameFamilyName: date group name names variable wrap
-disambiguate_CitationLabelDefault: variable
-disambiguate_CitationLabelInData: variable
+disambiguate_ByCiteTwoAuthorsSameFamilyName: date group name names pseudo_variable wrap
+disambiguate_CitationLabelDefault: pseudo_variable
+disambiguate_CitationLabelInData: pseudo_variable
 disambiguate_DifferentSpacingInInitials: group name names variable
-disambiguate_DisambiguateTrueAndYearSuffixOne: branch choose date group name names variable
+disambiguate_DisambiguateTrueAndYearSuffixOne: branch choose date group name names pseudo_variable variable
 disambiguate_DisambiguateTrueReflectedInBibliography: choose group name names variable
 disambiguate_DisambiguateWithThree: choose format group name names variable
 disambiguate_DisambiguateWithThree2: choose format group name names test_type variable
 disambiguate_DisambiguationHang: date group name names
 disambiguate_ExtraTextCitation: choose group name names variable
-disambiguate_FailWithYearSuffix: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+disambiguate_FailWithYearSuffix: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 disambiguate_FamilyNameOnly: date name names
 disambiguate_HonorFullnameInBibliography: name names
 disambiguate_ImplicitYearSuffixOnceOnly: date group name names variable wrap
 disambiguate_IncrementalExtraText: choose group label name names number_numeric variable
-disambiguate_InitializeWithButNoDisambiguation: branch case_capitalize_first case_lowercase choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
+disambiguate_InitializeWithButNoDisambiguation: branch case_capitalize_first case_lowercase choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
 disambiguate_LastOnlyFailWithByCite: date group name names
 disambiguate_NoTextElementUsesYearSuffixVariable: date name names wrap
 disambiguate_PrimaryNameGenerally: date group name names wrap
-disambiguate_PrimaryNameWithInitialsLimitedToPrimary: date group name names variable wrap
-disambiguate_PrimaryNameWithNonDroppingParticle: date group name names variable
+disambiguate_PrimaryNameWithInitialsLimitedToPrimary: date group name names pseudo_variable wrap
+disambiguate_PrimaryNameWithNonDroppingParticle: date group name names pseudo_variable
 disambiguate_PrimaryNameWithParticle: name names
-disambiguate_SetsOfNames: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-disambiguate_SkipAccessedYearSuffix: branch choose date format group name names term test_type test_variable value variable wrap
+disambiguate_SetsOfNames: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+disambiguate_SkipAccessedYearSuffix: branch choose date format group name names pseudo_variable term test_type test_variable value variable wrap
 disambiguate_ThreeNoAuthorNoTitleEntries: branch choose date group name names variable
 disambiguate_ToInitialOnly: name names
-disambiguate_Trigraph: variable
-disambiguate_WithOriginalYear: branch choose date format group label name names number_ordinal term test_is_numeric test_type test_variable value variable wrap
+disambiguate_Trigraph: pseudo_variable
+disambiguate_WithOriginalYear: branch choose date format group label name names number_ordinal pseudo_variable term test_is_numeric test_type test_variable value variable wrap
 disambiguate_YearCollapseWithInstitution: date group name names
-disambiguate_YearSuffixAndSort: branch date value variable wrap
+disambiguate_YearSuffixAndSort: branch date pseudo_variable value wrap
 disambiguate_YearSuffixAtTwoLevels: date group name names wrap
 disambiguate_YearSuffixFiftyTwoEntries: date group name names
 disambiguate_YearSuffixFiftyTwoEntriesByCite: date group name names
-disambiguate_YearSuffixMacroSameYearExplicit: date group name names variable
+disambiguate_YearSuffixMacroSameYearExplicit: date group name names pseudo_variable
 disambiguate_YearSuffixMacroSameYearImplicit: date group name names
-disambiguate_YearSuffixMidInsert: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+disambiguate_YearSuffixMidInsert: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 disambiguate_YearSuffixMixedDates: date group name names value
-disambiguate_YearSuffixTwoPairsBibliography: branch date name names variable wrap
-disambiguate_YearSuffixTwoPairsFirstNameBibliography: branch date name names variable wrap
-disambiguate_YearSuffixTwoPairsFullNamesBibliography: branch date name names variable wrap
+disambiguate_YearSuffixTwoPairsBibliography: branch date name names pseudo_variable wrap
+disambiguate_YearSuffixTwoPairsFirstNameBibliography: branch date name names pseudo_variable wrap
+disambiguate_YearSuffixTwoPairsFullNamesBibliography: branch date name names pseudo_variable wrap
 disambiguate_YearSuffixWithEtAlSubsequent: date group name names
 disambiguate_YearSuffixWithMixedCreatorTypes: date group name names value
-display_AuthorAsHeading: date display DisplayAttrs group name names variable
+display_AuthorAsHeading: date display DisplayAttrs group name names pseudo_variable variable
 display_DisplayBlock: date display DisplayAttrs group name names value variable wrap
-display_LostSuffix: branch choose date display DisplayAttrs format group label name names term test_type test_variable value variable wrap
-display_SecondFieldAlignClone: branch date display DisplayAttrs group name names variable wrap
-display_SecondFieldAlignMigratePunctuation: branch choose date format group label name names strip_periods test_type variable wrap
-etal_CitationAndBibliographyDecorationsInBibliography: choose date group label name names term test_variable variable wrap
-etal_CitationAndBibliographyDecorationsInCitation: choose date group label name names term test_variable variable wrap
+display_LostSuffix: branch choose date display DisplayAttrs format group label name names pseudo_variable term test_type test_variable value variable wrap
+display_SecondFieldAlignClone: branch date display DisplayAttrs group name names pseudo_variable variable wrap
+display_SecondFieldAlignMigratePunctuation: branch choose date format group label name names pseudo_variable strip_periods test_type variable wrap
+etal_CitationAndBibliographyDecorationsInBibliography: choose date group label name names pseudo_variable term test_variable wrap
+etal_CitationAndBibliographyDecorationsInCitation: choose date group label name names pseudo_variable term test_variable wrap
 etal_ShortFormOfName: name names
 etal_UseZeroFirst: group name names value
 flipflop_ApostropheInsideTag: variable
-flipflop_Apostrophes: branch case_capitalize_first case_lowercase case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+flipflop_Apostrophes: branch case_capitalize_first case_lowercase case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 flipflop_BoldfaceNodeLevelMarkup: value
 flipflop_CompleteCiteInPrefix: name names variable
 flipflop_ItalicsFlipped: format variable
@@ -338,51 +338,51 @@ flipflop_StartingApostrophe: variable
 form_TitleShort: variable
 form_TitleShortNoLong: variable
 form_TitleTestNoLongFalse: choose test_variable value
-fullstyles_ABdNT: branch case_capitalize_first case_uppercase choose date format group label name names number_numeric term test_is_numeric test_type test_variable value variable wrap
-fullstyles_APA: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
-fullstyles_ChicagoArticleTitleQuestion: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
-fullstyles_ChicagoAuthorDateSimple: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
-fullstyles_ChicagoNoteWithBibliographyWithPublisher: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
-group_ComplexNesting: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+fullstyles_ABdNT: branch case_capitalize_first case_uppercase choose date format group label name names number_numeric pseudo_variable term test_is_numeric test_type test_variable value variable wrap
+fullstyles_APA: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
+fullstyles_ChicagoArticleTitleQuestion: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
+fullstyles_ChicagoAuthorDateSimple: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
+fullstyles_ChicagoNoteWithBibliographyWithPublisher: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
+group_ComplexNesting: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 group_LegalWithAuthorDate: branch choose date name names test_type variable wrap
 group_ShortOutputOnly: group variable
 group_SuppressTermInMacro: branch case_lowercase choose format group term test_type variable wrap
 group_SuppressTermWhenNoOutputFromPartialDate: date group value
 group_SuppressValueWithEmptySubgroup: choose group test_variable value variable wrap
-group_SuppressWithEmptyNestedDateNode: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-integration_CitationSort: branch choose group label name names term variable wrap
-integration_CitationSortTwice: branch choose group label name names term variable wrap
+group_SuppressWithEmptyNestedDateNode: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+integration_CitationSort: branch choose group label name names pseudo_variable term wrap
+integration_CitationSortTwice: branch choose group label name names pseudo_variable term wrap
 integration_DeleteName: name names
 integration_DisambiguateAddGivenname1: date group name names wrap
 integration_DisambiguateAddGivenname2: date group name names wrap
 integration_DuplicateItem: date group name names wrap
 integration_DuplicateItem2: date group name names wrap
-integration_FirstReferenceNoteNumberPositionChange: branch choose date group name names term value variable wrap
-integration_IbidOnInsert: branch choose group label name names term variable wrap
-integration_IbidWithDifferentLocators: branch choose group label name names term value variable wrap
-integration_SimpleFirstReferenceNoteNumber: branch choose date group name names term value variable wrap
-integration_SimpleIbid: branch choose group label name names term value variable wrap
-integration_SubsequentWhenInterveningFootnote: branch choose group label name names value variable wrap
+integration_FirstReferenceNoteNumberPositionChange: branch choose date group name names pseudo_variable term value variable wrap
+integration_IbidOnInsert: branch choose group label name names pseudo_variable term wrap
+integration_IbidWithDifferentLocators: branch choose group label name names pseudo_variable term value wrap
+integration_SimpleFirstReferenceNoteNumber: branch choose date group name names pseudo_variable term value variable wrap
+integration_SimpleIbid: branch choose group label name names pseudo_variable term value wrap
+integration_SubsequentWhenInterveningFootnote: branch choose group label name names pseudo_variable value wrap
 integration_YearSuffixOnOffOn: date group name names wrap
-label_CollapsedPageNumberPluralDetection: group label variable
+label_CollapsedPageNumberPluralDetection: group label pseudo_variable variable
 label_CompactNamesAfterFullNames: name names
-label_EditorTranslator1: branch case_capitalize_first choose date group label name names test_type test_variable value variable wrap
+label_EditorTranslator1: branch case_capitalize_first choose date group label name names pseudo_variable test_type test_variable value variable wrap
 label_EditorTranslator2: variable
 label_EmptyLabelVanish: group label value variable wrap
-label_EmptyLabelVanishPage: variable wrap
+label_EmptyLabelVanishPage: pseudo_variable wrap
 label_ImplicitForm: name names
 label_MissingReturnsEmpty: name names
-label_NameLabelThroughSubstitute: branch case_capitalize_first case_lowercase case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_is_uncertain_date test_locator test_type test_variable value variable wrap
+label_NameLabelThroughSubstitute: branch case_capitalize_first case_lowercase case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_is_uncertain_date test_locator test_type test_variable value variable wrap
 label_NoFirstCharCapWithInTextClass: term
 label_NonexistentNameVariableLabel: name names
 label_PluralNumberOfVolumes: case_title group label variable
 label_PluralPagesWithAlphaPrefix: group label variable
-label_PluralWithAmpersand: group label variable
-label_PluralWithAnd: group label variable
-label_PluralWithCommaAnd: group label variable
-label_PluralWithCommaLocalizedAnd: group label variable
-label_PluralWithLocalizedAmpersand: group label variable
-label_PluralWithLocalizedAnd: group label variable
+label_PluralWithAmpersand: group label pseudo_variable
+label_PluralWithAnd: group label pseudo_variable
+label_PluralWithCommaAnd: group label pseudo_variable
+label_PluralWithCommaLocalizedAnd: group label pseudo_variable
+label_PluralWithLocalizedAmpersand: group label pseudo_variable
+label_PluralWithLocalizedAnd: group label pseudo_variable
 locale_EmptyDate: date variable wrap
 locale_EmptyPlusOverrideDate: date variable wrap
 locale_EmptyPlusOverrideStyleOpt: variable wrap
@@ -406,17 +406,17 @@ locale_TitleCaseGarbageLangEnglishLocale: case_title variable
 locale_TitleCaseGarbageLangNonEnglishLocale: case_title variable
 locale_TitleCaseNonEnglishLangUpperEmptyLocale: case_title variable
 locale_UnknownTerm: term variable wrap
-locator_SimpleLocators: date group label name names variable
-locator_SingularEmbeddedLabelAfterPlural: group label variable
-locator_TermSelection: group label variable
-locator_TrickyEntryForPlurals: group label variable
-locator_WithLeadingSpace: branch choose group label test_locator variable
-locator_WorkaroundTestForSubVerbo: branch choose label test_locator variable wrap
+locator_SimpleLocators: date group label name names pseudo_variable variable
+locator_SingularEmbeddedLabelAfterPlural: group label pseudo_variable variable
+locator_TermSelection: group label pseudo_variable variable
+locator_TrickyEntryForPlurals: group label pseudo_variable variable
+locator_WithLeadingSpace: branch choose group label pseudo_variable test_locator variable
+locator_WorkaroundTestForSubVerbo: branch choose label pseudo_variable test_locator variable wrap
 magic_AllowRepeatDateRenderings: choose date group test_type wrap
 magic_CapitalizeFirstOccurringNameParticle: name names
 magic_CapitalizeFirstOccurringTerm: term
-magic_CitationLabelInBibliography: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-magic_CitationLabelInCitation: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
+magic_CitationLabelInBibliography: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+magic_CitationLabelInCitation: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
 magic_EntrySpacingDouble: date group name names value variable wrap
 magic_HangingIndent: date group name names value variable wrap
 magic_ImplicitYearSuffixDelimiter: date group name names
@@ -438,13 +438,13 @@ magic_PunctuationInQuoteSuffixTrue: date name names variable wrap
 magic_PunctuationInQuoteTrueSuppressExtra: variable wrap
 magic_QuotesAndBraces1: variable wrap
 magic_QuotesAndBraces2: variable wrap
-magic_SecondFieldAlign: date group name names value variable wrap
+magic_SecondFieldAlign: date group name names pseudo_variable value variable wrap
 magic_StripPeriodsExcludeAffixes: group name names strip_periods variable
 magic_StripPeriodsFalse: variable wrap
 magic_StripPeriodsTrue: strip_periods variable wrap
 magic_StripPeriodsTrueShortForm: name names strip_periods variable wrap
 magic_SubsequentAuthorSubstitute: date group name names variable wrap
-magic_SubsequentAuthorSubstituteNotFooled: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+magic_SubsequentAuthorSubstituteNotFooled: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 magic_SubsequentAuthorSubstituteOfTitleField: date group name names wrap
 magic_SuperscriptChars: group value
 magic_SuppressDuplicateVariableRendering: name names variable wrap
@@ -475,20 +475,20 @@ name_CeltsAndToffsCrowdedInitials: name names
 name_CeltsAndToffsNoHyphens: name names
 name_CeltsAndToffsSpacedInitials: name names
 name_CeltsAndToffsWithHyphens: name names
-name_CiteGroupDelimiterWithYearCollapse: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
+name_CiteGroupDelimiterWithYearCollapse: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
 name_CiteGroupDelimiterWithYearSuffixCollapse: date group name names value
-name_CiteGroupDelimiterWithYearSuffixCollapse2: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
-name_CiteGroupDelimiterWithYearSuffixCollapse3: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
+name_CiteGroupDelimiterWithYearSuffixCollapse2: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
+name_CiteGroupDelimiterWithYearSuffixCollapse3: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
 name_CollapseRoleLabels: name names
 name_Delimiter: name names
 name_DelimiterAfterInverted: name names
-name_EditorTranslatorBoth: branch choose date format group name names number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+name_EditorTranslatorBoth: branch choose date format group name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 name_EditorTranslatorSameEmptyTerm: name names
 name_EditorTranslatorSameWithTerm: name names
-name_EditorTranslatorWithTranslatorOnlyBib: branch choose date format group name names number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+name_EditorTranslatorWithTranslatorOnlyBib: branch choose date format group name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 name_EtAlKanji: name names
 name_EtAlUseLast: name names
-name_EtAlWithCombined: branch choose date group label name names number_numeric term test_is_numeric test_type test_variable value variable wrap
+name_EtAlWithCombined: branch choose date group label name names number_numeric pseudo_variable term test_is_numeric test_type test_variable value variable wrap
 name_FirstInitialFullForm: name names
 name_FormattingOfParticles: name names
 name_GreekSimple: name names
@@ -673,7 +673,7 @@ number_LeadingZeros: choose group test_is_numeric value variable
 number_LimitOrdinalsToDayOne: date
 number_MixedPageRange: variable
 number_MixedText: number_numeric
-number_NewOrdinalsEdition: branch case_capitalize_first case_lowercase case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+number_NewOrdinalsEdition: branch case_capitalize_first case_lowercase case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 number_NewOrdinalsWithGenderChange: group number_ordinal variable
 number_OrdinalSpacing: format group number_ordinal strip_periods term value wrap
 number_PageFirst: group variable
@@ -697,7 +697,7 @@ page_NoOption: variable wrap
 page_NumberPageFirst: variable
 page_PluralDetectWithEndash: variable
 page_WithLocaleAndWeirdDelimiter: variable
-plural_LabelForced: group label variable
+plural_LabelForced: group label pseudo_variable
 plural_NameLabelAlways: name names
 plural_NameLabelContextualPlural: name names
 plural_NameLabelContextualSingular: name names
@@ -705,23 +705,23 @@ plural_NameLabelDefaultPlural: name names
 plural_NameLabelDefaultSingular: name names
 plural_NameLabelNever: name names
 position_FalseInBibliography: choose value variable
-position_FirstTrueOnlyOnce: branch choose date group label name names term value variable wrap
+position_FirstTrueOnlyOnce: branch choose date group label name names pseudo_variable term value variable wrap
 position_IbidInText: choose date group name names term variable wrap
-position_IbidSeparateCiteSameNote: choose date group label name names term value variable wrap
-position_IbidWithLocator: branch choose date group label name names term variable wrap
+position_IbidSeparateCiteSameNote: choose date group label name names pseudo_variable term value variable wrap
+position_IbidWithLocator: branch choose date group label name names pseudo_variable term variable wrap
 position_IbidWithMultipleSoloCitesInBackref: choose name names term
 position_IbidWithPrefixFullStop: choose term variable
 position_IbidWithSuffix: name names value
-position_IfIbidIsTrueThenSubsequentIsTrue: branch choose date group label name names term value variable wrap
-position_IfIbidWithLocatorIsTrueThenIbidIsTrue: branch choose date group label name names term value variable wrap
+position_IfIbidIsTrueThenSubsequentIsTrue: branch choose date group label name names pseudo_variable term value variable wrap
+position_IfIbidWithLocatorIsTrueThenIbidIsTrue: branch choose date group label name names pseudo_variable term value variable wrap
 position_NearNoteFalse: choose value
 position_NearNoteSameNote: choose variable wrap
 position_NearNoteUnsupported: choose value
-position_NearNoteWithPlugin: branch choose date format group label name names strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
-position_ResetNoteNumbers: choose group value variable
+position_NearNoteWithPlugin: branch choose date format group label name names pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable value variable wrap
+position_ResetNoteNumbers: choose group pseudo_variable value variable
 position_TrueInCitation: choose value variable
 punctuation_DateStripPeriods: date
-punctuation_DefaultYearSuffixDelimiter: branch case_lowercase case_title choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type variable wrap
+punctuation_DefaultYearSuffixDelimiter: branch case_lowercase case_title choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type variable wrap
 punctuation_DelimiterWithStripPeriodsAndSubstitute1: group name names strip_periods value variable
 punctuation_DelimiterWithStripPeriodsAndSubstitute2: group name names value variable
 punctuation_DelimiterWithStripPeriodsAndSubstitute3: group name names value variable
@@ -735,26 +735,26 @@ punctuation_FullMontyQuotesOut: group value wrap
 punctuation_NoSuppressOfPeriodBeforeSemicolon: group value wrap
 punctuation_OnMacro: group variable wrap
 punctuation_SemicolonDelimiter: group name names wrap
-punctuation_SuppressPrefixPeriodForDelimiterSemicolon: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+punctuation_SuppressPrefixPeriodForDelimiterSemicolon: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 quotes_Punctuation: value variable wrap
-quotes_PunctuationNasty: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+quotes_PunctuationNasty: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 quotes_PunctuationWithInnerQuote: value variable wrap
-quotes_QuotesUnderQuotesFalse: branch case_lowercase choose date format group name names number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
-simplespace_case1: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-sort_AguStyle: date group name names variable wrap
-sort_AguStyleReverseGroups: date group name names variable wrap
-sort_AuthorDateWithYearSuffix: branch case_capitalize_first choose date format group name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
+quotes_QuotesUnderQuotesFalse: branch case_lowercase choose date format group name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+simplespace_case1: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+sort_AguStyle: date group name names pseudo_variable wrap
+sort_AguStyleReverseGroups: date group name names pseudo_variable wrap
+sort_AuthorDateWithYearSuffix: branch case_capitalize_first choose date format group name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
 sort_BibliographyResortOnUpdate: name names
 sort_CaseInsensitiveBibliography: name names value
 sort_CaseInsensitiveCitation: variable
 sort_ChangeInNameSort: name names
-sort_ChicagoYearSuffix1: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
-sort_ChicagoYearSuffix2: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+sort_ChicagoYearSuffix1: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
+sort_ChicagoYearSuffix2: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 sort_Citation: name names
-sort_CitationNumberPrimaryAscendingViaMacroBibliography: group number_numeric variable wrap
-sort_CitationNumberPrimaryAscendingViaMacroCitation: group variable wrap
-sort_CitationNumberPrimaryAscendingViaVariableBibliography: group number_numeric variable wrap
-sort_CitationNumberPrimaryAscendingViaVariableCitation: group variable wrap
+sort_CitationNumberPrimaryAscendingViaMacroBibliography: group number_numeric pseudo_variable variable wrap
+sort_CitationNumberPrimaryAscendingViaMacroCitation: group pseudo_variable variable wrap
+sort_CitationNumberPrimaryAscendingViaVariableBibliography: group number_numeric pseudo_variable variable wrap
+sort_CitationNumberPrimaryAscendingViaVariableCitation: group pseudo_variable variable wrap
 sort_CitationSecondaryKey: date group name names
 sort_CiteGroupDelimiter: date group name names
 sort_ConditionalMacroDates: choose date group test_type value variable wrap
@@ -772,7 +772,7 @@ sort_EtAlUseLast: name names value variable wrap
 sort_FamilyOnly: name names value
 sort_GroupedByAuthorstring: date group name names
 sort_LatinUnicode: name names
-sort_LeadingA: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable value variable wrap
+sort_LeadingA: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable value variable wrap
 sort_LeadingApostropheOnNameParticle: name names value
 sort_LocalizedDateLimitedParts: date variable
 sort_NameImplicitSortOrderAndForm: name names value variable wrap
@@ -781,30 +781,30 @@ sort_NameParticleInNameSortTrue: name names value
 sort_NameVariable: name names value
 sort_NamesUseLast: date group name names value variable
 sort_NumberOfAuthorsAsKey: date name names value variable
-sort_OmittedBibRefMixedNumericStyle: choose group name names test_type variable
+sort_OmittedBibRefMixedNumericStyle: choose group name names pseudo_variable test_type variable
 sort_OmittedBibRefNonNumericStyle: choose group name names test_type variable
 sort_Quotes: choose test_type variable
-sort_RangeUnaffected: branch case_capitalize_first case_title choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
+sort_RangeUnaffected: branch case_capitalize_first case_title choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
 sort_SeparateAuthorsAndOthers: branch choose date format group name names test_type value variable wrap
 sort_StatusFieldAscending: variable
 sort_StatusFieldDescending: variable
 sort_StripMarkup: name names
-sort_SubstituteTitle: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+sort_SubstituteTitle: branch case_capitalize_first choose date format group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 sort_TestInheritance: name names
-sort_VariousNameMacros1: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-sort_VariousNameMacros2: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-sort_VariousNameMacros3: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
-sort_WithAndInOneEntry: branch case_capitalize_first choose date format group label name names number_ordinal strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
+sort_VariousNameMacros1: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+sort_VariousNameMacros2: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+sort_VariousNameMacros3: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
+sort_WithAndInOneEntry: branch case_capitalize_first choose date format group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_locator test_type test_variable variable wrap
 sortseparator_SortSeparatorEmpty: name names
 substitute_RepeatedNamesOk: group name names
-substitute_SharedMacro: branch case_capitalize_first case_lowercase choose date group label name names number_numeric number_ordinal strip_periods term test_is_numeric test_type test_variable value variable wrap
+substitute_SharedMacro: branch case_capitalize_first case_lowercase choose date group label name names number_numeric number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable value variable wrap
 substitute_SubstituteOnlyOnceString: name names
 substitute_SubstituteOnlyOnceTerm: name names
 substitute_SubstituteOnlyOnceTermEmpty: group name names value
 substitute_SubstituteOnlyOnceVariable: name names
 substitute_SuppressOrdinaryVariable: branch choose format group name names test_type variable
-testers_FirstAutoGeneratedZoteroPluginTest: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
-testers_SecondAutoGeneratedZoteroPluginTest: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable variable wrap
+testers_FirstAutoGeneratedZoteroPluginTest: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
+testers_SecondAutoGeneratedZoteroPluginTest: branch case_capitalize_first case_lowercase choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable variable wrap
 textcase_AfterQuote: case_title variable
 textcase_CapitalizeAll: case_capitalize_all variable
 textcase_CapitalizeFirst: case_capitalize_first variable
@@ -817,7 +817,7 @@ textcase_LocaleUnicode: case_uppercase variable
 textcase_Lowercase: case_lowercase variable
 textcase_NoSpaceBeforeApostrophe: case_title group name names variable
 textcase_NonEnglishChars: case_title variable
-textcase_RepeatedTitleBug: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal term test_is_numeric test_locator test_type test_variable value variable wrap
+textcase_RepeatedTitleBug: branch case_capitalize_first case_title choose date format group label name names number_numeric number_ordinal pseudo_variable term test_is_numeric test_locator test_type test_variable value variable wrap
 textcase_SentenceCapitalization: case_sentence variable
 textcase_SkipNameParticlesInTitleCase: case_title variable
 textcase_StopWordBeforeHyphen: case_title variable
@@ -837,8 +837,8 @@ textcase_TitleWithEnDash: case_title variable
 textcase_Uppercase: branch case_uppercase choose group name names test_type variable wrap
 textcase_UppercaseNumber: case_uppercase number_roman
 unicode_NonBreakingSpace: value variable wrap
-variables_ContainerTitleShort: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
-variables_ContainerTitleShort2: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal strip_periods term test_is_numeric test_type test_variable variable wrap
+variables_ContainerTitleShort: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
+variables_ContainerTitleShort2: branch case_capitalize_first case_lowercase choose date group label name names number_ordinal pseudo_variable strip_periods term test_is_numeric test_type test_variable variable wrap
 variables_TitleShortOnShortTitleNoTitle: variable
 variables_TitleShortOnShortTitleNoTitleCondition: choose group test_variable value variable
 variables_TitleShortOnShortTitleNoTitleGroup: group value variable wrap
