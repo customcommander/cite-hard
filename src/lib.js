@@ -170,17 +170,6 @@ function variable(ctx, reference, name, fallback) {
 }
 
 /**
- * A pseudo-variable: XSLT passes the value it read from ctx.
- * @param {!Object} ctx
- * @param {?} value
- */
-function pseudo_variable(ctx, value) {
-  const out = leaf(value ?? '');
-  out.variable = true;
-  return out;
-}
-
-/**
  * @param {!Object} ctx
  * @param {?} value
  */
@@ -298,6 +287,96 @@ function test_locator(ctx, label) {
   return test_variable(ctx.cite?.locator) && (ctx.cite.label ?? 'page') === label;
 }
 
+/**
+ * @param {?} value
+ * @return {IRNode}
+ */
+function pseudo_leaf(value) {
+  const out = leaf(value ?? '');
+  out.variable = true;
+  return out;
+}
+
+/** @param {!Object} ctx */
+function pseudo_locator(ctx) {
+  return pseudo_leaf(ctx.cite?.locator);
+}
+
+/** @param {!Object} ctx */
+function test_pseudo_locator(ctx) {
+  return test_variable(ctx.cite?.locator);
+}
+
+/** @param {!Object} ctx */
+function pseudo_label(ctx) {
+  return pseudo_leaf(ctx.cite?.label);
+}
+
+/** @param {!Object} ctx */
+function test_pseudo_label(ctx) {
+  return test_variable(ctx.cite?.label);
+}
+
+/** @param {!Object} ctx */
+function pseudo_citation_number(ctx) {
+  return pseudo_leaf(ctx.citationNumber);
+}
+
+/** @param {!Object} ctx */
+function test_pseudo_citation_number(ctx) {
+  return test_variable(ctx.citationNumber);
+}
+
+/** @param {!Object} ctx */
+function pseudo_year_suffix(ctx) {
+  return pseudo_leaf(ctx.yearSuffix);
+}
+
+/** @param {!Object} ctx */
+function test_pseudo_year_suffix(ctx) {
+  return test_variable(ctx.yearSuffix);
+}
+
+/** @param {!Object} ctx */
+function pseudo_first_reference_note_number(ctx) {
+  return pseudo_leaf(ctx.firstReferenceNoteNumber);
+}
+
+/** @param {!Object} ctx */
+function test_pseudo_first_reference_note_number(ctx) {
+  return test_variable(ctx.firstReferenceNoteNumber);
+}
+
+/** @param {!Object} ctx */
+function pseudo_citation_label(ctx) {
+  return pseudo_leaf(ctx.citationLabel);
+}
+
+/** @param {!Object} ctx */
+function test_pseudo_citation_label(ctx) {
+  return test_variable(ctx.citationLabel);
+}
+
+/**
+ * Always false until the Cluster context exists.
+ * @param {!Object} ctx
+ * @param {string} value
+ * @return {boolean}
+ */
+function test_position(ctx, value) {
+  return false;
+}
+
+/**
+ * Always false until disambiguation exists.
+ * @param {!Object} ctx
+ * @param {string} value
+ * @return {boolean}
+ */
+function test_disambiguate(ctx, value) {
+  return false;
+}
+
 function T() {
   return true;
 }
@@ -400,14 +479,27 @@ exports = {
   number_numeric,
   number_ordinal,
   number_roman,
+  pseudo_locator,
+  pseudo_label,
+  pseudo_citation_number,
+  pseudo_year_suffix,
+  pseudo_first_reference_note_number,
+  pseudo_citation_label,
   render,
   strip_periods,
-  pseudo_variable,
   substitute,
   term,
   test_is_numeric,
   test_is_uncertain_date,
   test_locator,
+  test_disambiguate,
+  test_pseudo_locator,
+  test_pseudo_label,
+  test_pseudo_citation_number,
+  test_pseudo_year_suffix,
+  test_pseudo_first_reference_note_number,
+  test_pseudo_citation_label,
+  test_position,
   test_type,
   test_variable,
   value,
