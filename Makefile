@@ -71,11 +71,27 @@ test-suite/%.compiled.js: vendor/test-suite/%.json src/transform.xsl src/lib.js 
 test-suite/%.test.js: vendor/test-suite/%.json test-suite/%.compiled.js src/fixture-test.jq passing.txt
 	@jq -r --arg name $* --rawfile processor test-suite/$*.compiled.js --rawfile passing passing.txt -f src/fixture-test.jq $< > $@
 
+# Index of the lib.js functions each fixture exercises, so a dev run can pick relevant fixtures. Run by hand.
+INFOS = $(patsubst vendor/test-suite/%.json,test-suite/%.info,$(sort $(SPECS)))
+
+test-suite/%.info: vendor/test-suite/%.json src/transform.xsl
+	@mkdir -p $(@D)
+	@echo "$*: $$(jq -j '.csl' $< | xsltproc --stringparam stylename $* src/transform.xsl - 2>/dev/null | grep -oE 'lib\.[A-Za-z_][A-Za-z0-9_]*' | sed 's/^lib\.//' | grep -vx layout | sort -u | tr '\n' ' ' | sed 's/ $$//')" > $@
+
+dev/test-suite-info.txt: $(INFOS)
+	@cat $^ > $@
+
 # Builds every fixture test. Run them with `node --test test-suite/*.test.js` (see `pnpm test`).
 # Fixtures not listed in passing.txt are generated with expectFailure: an unexpected pass fails the run like an unexpected fail.
 test-suite: $(TESTS)
 
 # Keep the compiled processors: they are intermediates of the tests but slow to rebuild.
-.SECONDARY:
+.PRECIOUS: test-suite/%.compiled.js
 
-.PHONY: vendor locales test-suite
+# Cheap to regenerate: don't keep them.
+.INTERMEDIATE: $(INFOS)
+
+# Removes the generated tests only, keeping the compiled processors. A dev run then globs just the tests built since.
+clean-tests:; rm -f test-suite/*.test.js
+
+.PHONY: vendor locales test-suite clean-tests
